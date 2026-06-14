@@ -47,6 +47,10 @@ It loads automatically and triggers on multi-session or audit work, even when yo
 
 **Any other agent (Cursor, Windsurf, custom loops, etc.):** the discipline lives in the *repository*, not in any one model — it's model-agnostic by design, because it exists precisely *for* the case where the author rotates across models and budgets. Paste the contents of `SKILL.md` into your always-loaded convention file (`CLAUDE.md`, `AGENTS.md`, `.cursorrules`) or system prompt. The only thing you lose is automatic triggering; the discipline is identical.
 
+## Pairs with handoff-tracker
+
+Seamkeeper is standalone. It also composes cleanly with its companion skill **handoff-tracker**, which governs the operator-facing decision layer *above the code* — the same fork seen from two altitudes: seamkeeper's in-code "rejected because" residue and handoff-tracker's surfaced option set describe the same choice, one in the code and one at the orchestration layer. Neither depends on the other: https://github.com/knowledgeco/handoff-tracker
+
 ## Contributing
 
 The skill practices what it preaches — every line is meant to be load-bearing. If you extend it, run the recoverability test on your own additions: if the reader could get it from the code, leave it out. An over-grown continuity ledger becomes the fragmentation it was built to prevent.
